@@ -1,0 +1,332 @@
+{
+  "Yahtzee.Tests/ScoringRulesTests.cs": {
+    "mtime": 1793205362.813454,
+    "seen": 1794421413.6274354,
+    "ast_hash": "76b39451f6d0e925eaa161c4e990bb85",
+    "semantic_hash": "76b39451f6d0e925eaa161c4e990bb85"
+  },
+  "Yahtzee.Tests/Yahtzee.Tests.csproj": {
+    "mtime": 1793225726.417057,
+    "seen": 1794421413.6274354,
+    "ast_hash": "bd7521fb7470ec3a6142112bd2267150",
+    "semantic_hash": "bd7521fb7470ec3a6142112bd2267150"
+  },
+  "Yahtzee.slnx": {
+    "mtime": 1793207230.977225,
+    "seen": 1794421413.6274354,
+    "ast_hash": "e523c71c13fdbce674d136631eb110d7",
+    "semantic_hash": "e523c71c13fdbce674d136631eb110d7"
+  },
+  "Yahtzee/App.xaml": {
+    "mtime": 1791482037.9519057,
+    "seen": 1794421413.6274354,
+    "ast_hash": "593d3c6d9a02c5592038441f0edc9b8f",
+    "semantic_hash": "593d3c6d9a02c5592038441f0edc9b8f"
+  },
+  "Yahtzee/App.xaml.cs": {
+    "mtime": 1792169392.6329756,
+    "seen": 1794421413.6274354,
+    "ast_hash": "0f9345937e10788aeb32321a0533b604",
+    "semantic_hash": "0f9345937e10788aeb32321a0533b604"
+  },
+  "Yahtzee/AppShell.xaml": {
+    "mtime": 1794000310.938238,
+    "seen": 1794421413.6274354,
+    "ast_hash": "3662fd9157b8d1d64a8c6ec8ed1e1e90",
+    "semantic_hash": "3662fd9157b8d1d64a8c6ec8ed1e1e90"
+  },
+  "Yahtzee/AppShell.xaml.cs": {
+    "mtime": 1792169791.6620128,
+    "seen": 1794421413.6274354,
+    "ast_hash": "0232699ebae0d54c2d9833a83af18c67",
+    "semantic_hash": "0232699ebae0d54c2d9833a83af18c67"
+  },
+  "Yahtzee/Data/Constants.cs": {
+    "mtime": 1794000435.699773,
+    "seen": 1794421413.6274354,
+    "ast_hash": "5e3037364694343d98e6b00a0f48eb31",
+    "semantic_hash": "5e3037364694343d98e6b00a0f48eb31"
+  },
+  "Yahtzee/Data/DatabaseInitializationService.cs": {
+    "mtime": 1794000311.7824392,
+    "seen": 1794421413.6274354,
+    "ast_hash": "24262a893dbbfb21da9af350e00040a2",
+    "semantic_hash": "24262a893dbbfb21da9af350e00040a2"
+  },
+  "Yahtzee/Data/Repositories/GameStateRepository.cs": {
+    "mtime": 1793730851.4842076,
+    "seen": 1794421413.6274354,
+    "ast_hash": "3257e056e07a85321514eb3254525a1f",
+    "semantic_hash": "3257e056e07a85321514eb3254525a1f"
+  },
+  "Yahtzee/Data/Repositories/ResultRepository.cs": {
+    "mtime": 1793998633.3185623,
+    "seen": 1794421413.6274354,
+    "ast_hash": "7a6549471faf368da3a6cecff8969486",
+    "semantic_hash": "7a6549471faf368da3a6cecff8969486"
+  },
+  "Yahtzee/Data/SqliteService.cs": {
+    "mtime": 1792524269.054643,
+    "seen": 1794421413.6274354,
+    "ast_hash": "d26e5ad76c8932eddef8f80a2885bf07",
+    "semantic_hash": "d26e5ad76c8932eddef8f80a2885bf07"
+  },
+  "Yahtzee/GlobalUsings.cs": {
+    "mtime": 1794000312.3201435,
+    "seen": 1794421413.6274354,
+    "ast_hash": "a65f0a626d7ad640778adec2d6fe1592",
+    "semantic_hash": "a65f0a626d7ad640778adec2d6fe1592"
+  },
+  "Yahtzee/MauiProgram.cs": {
+    "mtime": 1794000311.3117588,
+    "seen": 1794421413.6274354,
+    "ast_hash": "d8aa378fe8708ab6a0943f11349bb7ac",
+    "semantic_hash": "d8aa378fe8708ab6a0943f11349bb7ac"
+  },
+  "Yahtzee/Models/Die.cs": {
+    "mtime": 1794041329.5335562,
+    "seen": 1794421413.6274354,
+    "ast_hash": "c33de9c3f0e9ac6ffbc5886c9564a9bb",
+    "semantic_hash": "c33de9c3f0e9ac6ffbc5886c9564a9bb"
+  },
+  "Yahtzee/Models/GameResult.cs": {
+    "mtime": 1793774126.2002318,
+    "seen": 1794421413.6274354,
+    "ast_hash": "7a51ba0bea5d6a30e8c6752186194a76",
+    "semantic_hash": "7a51ba0bea5d6a30e8c6752186194a76"
+  },
+  "Yahtzee/Models/GameState.cs": {
+    "mtime": 1793675713.995314,
+    "seen": 1794421413.6274354,
+    "ast_hash": "81f8c4385bf5e9a8f19b4f66db5ce33e",
+    "semantic_hash": "81f8c4385bf5e9a8f19b4f66db5ce33e"
+  },
+  "Yahtzee/Models/ScoreCategory.cs": {
+    "mtime": 1794041330.211163,
+    "seen": 1794421413.6274354,
+    "ast_hash": "1ea89116617b30d52cc482d23269518c",
+    "semantic_hash": "1ea89116617b30d52cc482d23269518c"
+  },
+  "Yahtzee/PageModels/GamePageModel.cs": {
+    "mtime": 1794023581.422984,
+    "seen": 1794421413.6274354,
+    "ast_hash": "1793626358eea662047ef6a725ebfb5c",
+    "semantic_hash": "1793626358eea662047ef6a725ebfb5c"
+  },
+  "Yahtzee/PageModels/MainPageModel.cs": {
+    "mtime": 1794000321.4300492,
+    "seen": 1794421413.6274354,
+    "ast_hash": "53bb81b9456e6178fea478d731338938",
+    "semantic_hash": "53bb81b9456e6178fea478d731338938"
+  },
+  "Yahtzee/PageModels/ScoreHistoryPageModel.cs": {
+    "mtime": 1793998634.995756,
+    "seen": 1794421413.6274354,
+    "ast_hash": "a217a4d2534e3187c933ccfc924ba669",
+    "semantic_hash": "a217a4d2534e3187c933ccfc924ba669"
+  },
+  "Yahtzee/Pages/GameEndPopupPage.xaml": {
+    "mtime": 1794039463.6826546,
+    "seen": 1794421413.6274354,
+    "ast_hash": "64eeb2fe14c3ef58435ecc323298ccb4",
+    "semantic_hash": "64eeb2fe14c3ef58435ecc323298ccb4"
+  },
+  "Yahtzee/Pages/GameEndPopupPage.xaml.cs": {
+    "mtime": 1793997943.6187053,
+    "seen": 1794421413.6274354,
+    "ast_hash": "d39dc659f788ab5be7ee9ee0f6f4c2b0",
+    "semantic_hash": "d39dc659f788ab5be7ee9ee0f6f4c2b0"
+  },
+  "Yahtzee/Pages/GamePage.xaml": {
+    "mtime": 1794041910.39995,
+    "seen": 1794421413.6274354,
+    "ast_hash": "183a5c2a96a6e4936c63b48874819d7f",
+    "semantic_hash": "183a5c2a96a6e4936c63b48874819d7f"
+  },
+  "Yahtzee/Pages/GamePage.xaml.cs": {
+    "mtime": 1794042017.1818352,
+    "seen": 1794421413.6274354,
+    "ast_hash": "66cacd7cff7a03775fd9a098c33de38f",
+    "semantic_hash": "66cacd7cff7a03775fd9a098c33de38f"
+  },
+  "Yahtzee/Pages/MainPage.xaml": {
+    "mtime": 1794000310.5065188,
+    "seen": 1794421413.6274354,
+    "ast_hash": "61afd8dc79c9aa6c87be0187fec49892",
+    "semantic_hash": "61afd8dc79c9aa6c87be0187fec49892"
+  },
+  "Yahtzee/Pages/MainPage.xaml.cs": {
+    "mtime": 1791482044.3977892,
+    "seen": 1794421413.6274354,
+    "ast_hash": "8c9ae2f256e39d7ca52bf1336df5e625",
+    "semantic_hash": "8c9ae2f256e39d7ca52bf1336df5e625"
+  },
+  "Yahtzee/Pages/ScoreHistoryPage.xaml": {
+    "mtime": 1793998635.6332853,
+    "seen": 1794421413.6274354,
+    "ast_hash": "913dc42026121f114c82dc87eda0bbba",
+    "semantic_hash": "913dc42026121f114c82dc87eda0bbba"
+  },
+  "Yahtzee/Pages/ScoreHistoryPage.xaml.cs": {
+    "mtime": 1793773954.859497,
+    "seen": 1794421413.6274354,
+    "ast_hash": "480cd51c9d24479ba5eedeffc7f5c35c",
+    "semantic_hash": "480cd51c9d24479ba5eedeffc7f5c35c"
+  },
+  "Yahtzee/Platforms/Android/MainActivity.cs": {
+    "mtime": 1791482043.471858,
+    "seen": 1794421413.6274354,
+    "ast_hash": "ef59234ead7d406af230ef606df2a8ef",
+    "semantic_hash": "ef59234ead7d406af230ef606df2a8ef"
+  },
+  "Yahtzee/Platforms/Android/MainApplication.cs": {
+    "mtime": 1791482041.5986648,
+    "seen": 1794421413.6274354,
+    "ast_hash": "b605d473b0c37ed43337b5cd4b362b3a",
+    "semantic_hash": "b605d473b0c37ed43337b5cd4b362b3a"
+  },
+  "Yahtzee/Platforms/MacCatalyst/AppDelegate.cs": {
+    "mtime": 1791482043.4991825,
+    "seen": 1794421413.6274354,
+    "ast_hash": "d6481979c28f6b1e8b93f38d7c7e3d90",
+    "semantic_hash": "d6481979c28f6b1e8b93f38d7c7e3d90"
+  },
+  "Yahtzee/Platforms/MacCatalyst/Program.cs": {
+    "mtime": 1791482042.3764818,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f8a9d681775b763fc01f9ea726059d0a",
+    "semantic_hash": "f8a9d681775b763fc01f9ea726059d0a"
+  },
+  "Yahtzee/Platforms/Windows/App.xaml": {
+    "mtime": 1791482038.3520703,
+    "seen": 1794421413.6274354,
+    "ast_hash": "94b16990d7100b66da21da10ad843d85",
+    "semantic_hash": "94b16990d7100b66da21da10ad843d85"
+  },
+  "Yahtzee/Platforms/Windows/App.xaml.cs": {
+    "mtime": 1791482043.4049282,
+    "seen": 1794421413.6274354,
+    "ast_hash": "9f28e72d2d5efe8a3e2ca07965842d90",
+    "semantic_hash": "9f28e72d2d5efe8a3e2ca07965842d90"
+  },
+  "Yahtzee/Platforms/iOS/AppDelegate.cs": {
+    "mtime": 1791482043.4454017,
+    "seen": 1794421413.6274354,
+    "ast_hash": "d6481979c28f6b1e8b93f38d7c7e3d90",
+    "semantic_hash": "d6481979c28f6b1e8b93f38d7c7e3d90"
+  },
+  "Yahtzee/Platforms/iOS/Program.cs": {
+    "mtime": 1791482042.4004922,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f8a9d681775b763fc01f9ea726059d0a",
+    "semantic_hash": "f8a9d681775b763fc01f9ea726059d0a"
+  },
+  "Yahtzee/Properties/launchSettings.json": {
+    "mtime": 1791482038.4159863,
+    "seen": 1794421413.6274354,
+    "ast_hash": "4e57b643958c5bf8b3edc47dc24a9cec",
+    "semantic_hash": "4e57b643958c5bf8b3edc47dc24a9cec"
+  },
+  "Yahtzee/Resources/Fonts/FluentUI.cs": {
+    "mtime": 1791482043.2541347,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f8d08360f65af33700e71eeaa3172c70",
+    "semantic_hash": "f8d08360f65af33700e71eeaa3172c70"
+  },
+  "Yahtzee/Resources/Styles/AppStyles.xaml": {
+    "mtime": 1791482038.4631796,
+    "seen": 1794421413.6274354,
+    "ast_hash": "63f40d17ef093cfc87bfa01e038018df",
+    "semantic_hash": "63f40d17ef093cfc87bfa01e038018df"
+  },
+  "Yahtzee/Resources/Styles/Colors.xaml": {
+    "mtime": 1793039365.324633,
+    "seen": 1794421413.6274354,
+    "ast_hash": "7e09b8dab28b34148c840815ed651a15",
+    "semantic_hash": "7e09b8dab28b34148c840815ed651a15"
+  },
+  "Yahtzee/Resources/Styles/Styles.xaml": {
+    "mtime": 1791482038.468726,
+    "seen": 1794421413.6274354,
+    "ast_hash": "093c175945272d43c36880ba28064fd5",
+    "semantic_hash": "093c175945272d43c36880ba28064fd5"
+  },
+  "Yahtzee/Scoring/ScoringCategory.cs": {
+    "mtime": 1794017168.8845708,
+    "seen": 1794421413.6274354,
+    "ast_hash": "bd02f73561db825e8639461a8c6f6398",
+    "semantic_hash": "bd02f73561db825e8639461a8c6f6398"
+  },
+  "Yahtzee/Scoring/ScoringRules.cs": {
+    "mtime": 1793318270.1523783,
+    "seen": 1794421413.6274354,
+    "ast_hash": "4c920ff396405e81ac9d473fdd3152f5",
+    "semantic_hash": "4c920ff396405e81ac9d473fdd3152f5"
+  },
+  "Yahtzee/Services/IErrorHandler.cs": {
+    "mtime": 1791482043.7202685,
+    "seen": 1794421413.6274354,
+    "ast_hash": "3a78d0dc60adc1c50da6e5492b020714",
+    "semantic_hash": "3a78d0dc60adc1c50da6e5492b020714"
+  },
+  "Yahtzee/Services/ModalErrorHandler.cs": {
+    "mtime": 1794000360.6797361,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f3559c0c48e9658fd70c24e3243ba040",
+    "semantic_hash": "f3559c0c48e9658fd70c24e3243ba040"
+  },
+  "Yahtzee/Yahtzee.csproj": {
+    "mtime": 1793893919.064178,
+    "seen": 1794421413.6274354,
+    "ast_hash": "36efb073a261bf6f7c02399baad0cad3",
+    "semantic_hash": "36efb073a261bf6f7c02399baad0cad3"
+  },
+  "AGENTS.md": {
+    "mtime": 1794000827.2790928,
+    "seen": 1794421413.6274354,
+    "ast_hash": "376c18fd87572e340fced2c890be4b17",
+    "semantic_hash": "376c18fd87572e340fced2c890be4b17"
+  },
+  "KNOWLEDGE.md": {
+    "mtime": 1794042102.9234147,
+    "seen": 1794421413.6274354,
+    "ast_hash": "74d8df13271997669481c8ccfe6ecf77",
+    "semantic_hash": "74d8df13271997669481c8ccfe6ecf77"
+  },
+  "PLAN.md": {
+    "mtime": 1794042176.8594701,
+    "seen": 1794421413.6274354,
+    "ast_hash": "ef241249060614c413a0cce8ef51c762",
+    "semantic_hash": "ef241249060614c413a0cce8ef51c762"
+  },
+  "Yahtzee/Resources/Raw/AboutAssets.txt": {
+    "mtime": 1791482038.4588978,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f2a9b40b175b413ea2fc7421ee26c6a5",
+    "semantic_hash": "f2a9b40b175b413ea2fc7421ee26c6a5"
+  },
+  "Yahtzee/Resources/AppIcon/appicon.svg": {
+    "mtime": 1791482038.4184763,
+    "seen": 1794421413.6274354,
+    "ast_hash": "5c7fce998bd02a44ecccee4b477919f8",
+    "semantic_hash": "5c7fce998bd02a44ecccee4b477919f8"
+  },
+  "Yahtzee/Resources/AppIcon/appiconfg.svg": {
+    "mtime": 1791482038.4189568,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f90b41ec7837716bd7ed08c88114e060",
+    "semantic_hash": "f90b41ec7837716bd7ed08c88114e060"
+  },
+  "Yahtzee/Resources/Splash/splash.svg": {
+    "mtime": 1791482038.4610443,
+    "seen": 1794421413.6274354,
+    "ast_hash": "f90b41ec7837716bd7ed08c88114e060",
+    "semantic_hash": "f90b41ec7837716bd7ed08c88114e060"
+  },
+  "Yahtzee/Resources/Splash/yahtzee_logo.svg": {
+    "mtime": 1792529807.8843548,
+    "seen": 1794421413.6274354,
+    "ast_hash": "64c86cfaac42d38e3f77b5a4f8a90983",
+    "semantic_hash": "64c86cfaac42d38e3f77b5a4f8a90983"
+  }
+}
