@@ -1,0 +1,106 @@
+{
+  "run_id": "45c1b15d",
+  "workflow_id": "speckit",
+  "installed_workflow_id": "speckit",
+  "installed_registry_root": null,
+  "status": "failed",
+  "current_step_index": 0,
+  "current_step_id": "specify",
+  "step_results": {
+    "specify": {
+      "type": "command",
+      "integration": "generic",
+      "model": null,
+      "options": {},
+      "input": {
+        "args": "placeholder"
+      },
+      "output": {
+        "command": "speckit.specify",
+        "integration": "generic",
+        "model": null,
+        "reasoning_effort": null,
+        "context_size": null,
+        "options": {},
+        "input": {
+          "args": "placeholder"
+        },
+        "integration_args": [],
+        "integration_options": {},
+        "exit_code": 1,
+        "dispatched": false
+      },
+      "status": "failed",
+      "error": "Cannot dispatch command 'speckit.specify': integration 'generic' CLI not found or not installed, or the integration does not support CLI dispatch. If the CLI is missing, install it or check 'specify integration list'; if the integration does not support CLI dispatch, set the step's 'integration' to one that does.",
+      "integration_args": [],
+      "integration_options": {}
+    }
+  },
+  "workflow_dir": "C:\\Source Codes\\Learning_Mobile\\Battleship\\.specify\\workflows\\speckit",
+  "created_at": "2026-11-10T21:27:10.968221+00:00",
+  "updated_at": "2026-11-10T21:27:11.412432+00:00",
+  "error": "Cannot dispatch command 'speckit.specify': integration 'generic' CLI not found or not installed, or the integration does not support CLI dispatch. If the CLI is missing, install it or check 'specify integration list'; if the integration does not support CLI dispatch, set the step's 'integration' to one that does.",
+  "inputs": {
+    "spec": "placeholder",
+    "integration": "generic"
+  },
+  "execution": {
+    "version": 2,
+    "sequence": {
+      "source": "- id: specify\n  command: speckit.specify\n  integration: '{{ inputs.integration }}'\n  input:\n    args: '{{ inputs.spec }}'\n- id: review-spec\n  type: gate\n  message: Review the generated spec before planning.\n  options:\n  - approve\n  - reject\n  on_reject: abort\n- id: plan\n  command: speckit.plan\n  integration: '{{ inputs.integration }}'\n  input:\n    args: '{{ inputs.spec }}'\n- id: review-plan\n  type: gate\n  message: Review the plan before generating tasks.\n  options:\n  - approve\n  - reject\n  on_reject: abort\n- id: tasks\n  command: speckit.tasks\n  integration: '{{ inputs.integration }}'\n  input:\n    args: '{{ inputs.spec }}'\n- id: implement\n  command: speckit.implement\n  integration: '{{ inputs.integration }}'\n  input:\n    args: '{{ inputs.spec }}'\n",
+      "nodes": [
+        {
+          "phase": "blocked",
+          "active": false,
+          "result": {
+            "type": "command",
+            "integration": "generic",
+            "model": null,
+            "options": {},
+            "input": {
+              "args": "placeholder"
+            },
+            "output": {
+              "command": "speckit.specify",
+              "integration": "generic",
+              "model": null,
+              "reasoning_effort": null,
+              "context_size": null,
+              "options": {},
+              "input": {
+                "args": "placeholder"
+              },
+              "integration_args": [],
+              "integration_options": {},
+              "exit_code": 1,
+              "dispatched": false
+            },
+            "status": "failed",
+            "error": "Cannot dispatch command 'speckit.specify': integration 'generic' CLI not found or not installed, or the integration does not support CLI dispatch. If the CLI is missing, install it or check 'specify integration list'; if the integration does not support CLI dispatch, set the step's 'integration' to one that does.",
+            "integration_args": [],
+            "integration_options": {}
+          },
+          "outcome": "failed",
+          "error": "Cannot dispatch command 'speckit.specify': integration 'generic' CLI not found or not installed, or the integration does not support CLI dispatch. If the CLI is missing, install it or check 'specify integration list'; if the integration does not support CLI dispatch, set the step's 'integration' to one that does."
+        },
+        {
+          "phase": "ready"
+        },
+        {
+          "phase": "ready"
+        },
+        {
+          "phase": "ready"
+        },
+        {
+          "phase": "ready"
+        },
+        {
+          "phase": "ready"
+        }
+      ]
+    },
+    "offset": 0,
+    "initial": {}
+  }
+}

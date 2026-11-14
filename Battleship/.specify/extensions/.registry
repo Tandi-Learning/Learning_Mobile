@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "extensions": {
+    "assess": {
+      "version": "1.0.2",
+      "source": "local",
+      "manifest_hash": "sha256:c446e95c0cfc9482eb794fa90d428c5da3257162515db2cebd9ae3ec534d1919",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "generic": [
+          "speckit.assess.intake",
+          "speckit.assess.research",
+          "speckit.assess.define",
+          "speckit.assess.shape",
+          "speckit.assess.decide"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-11-10T19:48:54.024958+00:00",
+      "generic_artifact_hashes": {
+        ".specify/commands/speckit.assess.intake.md": "cf976d0022fb0654fa18e233756dd73c69f654948f89767cc87f346a93cc36af",
+        ".specify/commands/speckit.assess.research.md": "7f7235f28391f4e78fceefa0c10ed904e36941d1d93039f8577c370c6568ad48",
+        ".specify/commands/speckit.assess.define.md": "04bf7694da7d35dd047d22292036dedf2fffaaf40ae236cb065c81ab62b12548",
+        ".specify/commands/speckit.assess.shape.md": "707b476fcce046aba0b7a8f63960e4da2c00273ded25282c2a101f6228f7b636",
+        ".specify/commands/speckit.assess.decide.md": "c9d079377633b013a03279336628e0c9748f024436839308ee4c45b8cf1a9950"
+      }
+    },
+    "bug": {
+      "version": "1.0.2",
+      "source": "local",
+      "manifest_hash": "sha256:00ec851a8e57713e9d65401e4c7fa5b4fa4a689decacb0b654ba5411c653b647",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "generic": [
+          "speckit.bug.assess",
+          "speckit.bug.fix",
+          "speckit.bug.test"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-11-10T20:03:42.728725+00:00",
+      "generic_artifact_hashes": {
+        ".specify/commands/speckit.bug.assess.md": "2ac856af0c5391bac202a4904f99aa4c3065c10ccd6f06ae0b89e6952117c988",
+        ".specify/commands/speckit.bug.fix.md": "fc0562c2c4e302be70c07f0fd992664d149bca8f6a069cea3205680d3d09150a",
+        ".specify/commands/speckit.bug.test.md": "df3501e2704e5d51685ee8444c029b78c172d64100af52f77c87613aab9d1001"
+      }
+    },
+    "companion": {
+      "version": "0.27.0",
+      "source": "local",
+      "manifest_hash": "sha256:1659a88136635fccc4ac2e84a1fffba1005cb378a50631e5a00dad05c0122e88",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "generic": [
+          "speckit.companion.before-step",
+          "speckit.companion.after-specify",
+          "speckit.companion.after-plan",
+          "speckit.companion.after-tasks",
+          "speckit.companion.after-implement",
+          "speckit.companion.before-converge",
+          "speckit.companion.after-converge",
+          "speckit.companion.status",
+          "speckit.companion.resume",
+          "speckit.companion.specify",
+          "speckit.companion.plan",
+          "speckit.companion.tasks",
+          "speckit.companion.implement",
+          "speckit.companion.classify",
+          "speckit.companion.mark-complete",
+          "speckit.companion.auto",
+          "speckit.companion.doctor",
+          "speckit.companion.on-prompt",
+          "speckit.companion.on-stop"
+        ]
+      },
+      "registered_skills": [],
+      "generic_artifact_hashes": {
+        ".specify/commands/speckit.companion.before-step.md": "ac2f00a5f1127509f9d782d9ff4ed4c5d783dd30de383e462e17c41a0e33d2f4",
+        ".specify/commands/speckit.companion.after-specify.md": "97a239a98fbf1f3ec509066e2902302d79ef9ad5d96b572b708b931a87cef6da",
+        ".specify/commands/speckit.companion.after-plan.md": "8d60924e35776da0f2eca751c4815d0faeea96b6e5459cadc35b50d05270f753",
+        ".specify/commands/speckit.companion.after-tasks.md": "e0cac6a75e9a9ac507eb386aa039fd4a35e21b6278aa775cc81ade2e43fc7d3d",
+        ".specify/commands/speckit.companion.after-implement.md": "afab41f1c66d7f3c68628911b6dc12f13f8833860a6b3378d08da9a116401526",
+        ".specify/commands/speckit.companion.before-converge.md": "20217788a30d93dba88fc81a68e08f919648f0cfd39c2dff36894bc2c66090d5",
+        ".specify/commands/speckit.companion.after-converge.md": "6f065ee60b939221b12c75d9bacc3bf6cd72cbaa72252ee0b93d895486da0cd2",
+        ".specify/commands/speckit.companion.status.md": "7a0266267bef56af6228b9a444088ad59d1b6b2fb5b60d7a411d740ac6432481",
+        ".specify/commands/speckit.companion.resume.md": "73317417ed5880f9373be7f8a8bf81844df5bfd11743b70f7e5e3a8c7f9482e4",
+        ".specify/commands/speckit.companion.specify.md": "4010ef0e9a1561d1441f3c006d3192f8ce027e4a9ac6cd271788c6f0e1ba51f8",
+        ".specify/commands/speckit.companion.plan.md": "1128d374ffe4dee87e5f89039bdb3072fcb7bd428d0e73d95d30202948ec06f9",
+        ".specify/commands/speckit.companion.tasks.md": "469c9730f8ce32e4796351006e676d7e1865ac62e8d1f57ae4e9db961089a302",
+        ".specify/commands/speckit.companion.implement.md": "3db5ac9ca708a0671613bd5542b03d870839ba7f2997e2a72d0411713a5881ba",
+        ".specify/commands/speckit.companion.classify.md": "174b6eb430ffc2211e31c0dad1e09cbdf85f8abce96f6280c2e3abfec3639c83",
+        ".specify/commands/speckit.companion.mark-complete.md": "9ec7fc83279ead46fcfa8c3c067f1c2a9a90117c7975c190dba83bd8eaf343e6",
+        ".specify/commands/speckit.companion.auto.md": "1546e962e1039a44d252d7acee1739720fe742ae1223eef785afadd4ae7758bc",
+        ".specify/commands/speckit.companion.doctor.md": "c52d70a0f99295a5cb29f70f453a74ae5a8d6fbc2d7db5b1f7f8051ec9c05ed1",
+        ".specify/commands/speckit.companion.on-prompt.md": "5795db6344cdecb925a4a73221a93eb0f97f51f9b1166b23d3925f3dc5df7885",
+        ".specify/commands/speckit.companion.on-stop.md": "65755b26b5cbd25bcd407a2f38e7aeb146b21f5642909ac91a073d45065511cf"
+      },
+      "installed_at": "2026-11-13T06:12:11.161357+00:00"
+    }
+  }
+}

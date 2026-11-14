@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://battleship.local/schemas/game-state.v1.json",
+  "title": "Battleship match state",
+  "description": "Serialized GameState produced by GameStateSerializer (AC-2). Version 1. The session tally is deliberately not part of this payload.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "seed", "status", "turn", "shots", "playerBoard", "aiBoard"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "seed": { "type": "integer" },
+    "status": {
+      "type": "string",
+      "enum": ["FleetPlacement", "InProgress", "Victory", "Defeat", "Abandoned"]
+    },
+    "turn": { "type": "string", "enum": ["Player", "Ai"] },
+    "shots": {
+      "type": "array",
+      "description": "Full ordered shot history (FR-009). Sequence must be 1..n with no gaps.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sequence", "target", "firedBy", "outcome"],
+        "properties": {
+          "sequence": { "type": "integer", "minimum": 1 },
+          "target": { "$ref": "#/$defs/coordinate" },
+          "firedBy": { "type": "string", "enum": ["Player", "Ai"] },
+          "outcome": { "$ref": "#/$defs/outcome" }
+        }
+      }
+    },
+    "playerBoard": { "$ref": "#/$defs/board" },
+    "aiBoard": { "$ref": "#/$defs/board" }
+  },
+  "$defs": {
+    "coordinate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["column", "row"],
+      "description": "column 0-9 maps to A-J; row 1-10 (FR-001).",
+      "properties": {
+        "column": { "type": "integer", "minimum": 0, "maximum": 9 },
+        "row": { "type": "integer", "minimum": 1, "maximum": 10 }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": { "type": "string", "enum": ["Miss", "Hit", "HitAndSank"] },
+        "shipType": {
+          "type": "string",
+          "enum": ["Carrier", "Battleship", "Cruiser", "Submarine", "Destroyer"]
+        }
+      },
+      "if": { "properties": { "kind": { "const": "HitAndSank" } }, "required": ["kind"] },
+      "then": { "required": ["kind", "shipType"] },
+      "else": { "not": { "required": ["shipType"] } }
+    },
+    "ship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "origin", "orientation", "hits"],
+      "properties": {
+        "type": { "type": "string", "enum": ["Carrier", "Battleship", "Cruiser", "Submarine", "Destroyer"] },
+        "origin": { "$ref": "#/$defs/coordinate" },
+        "orientation": { "type": "string", "enum": ["Horizontal", "Vertical"] },
+        "hits": {
+          "type": "array",
+          "description": "Distinct cells hit on this ship; length never exceeds the ship length (FR-004).",
+          "items": { "$ref": "#/$defs/coordinate" },
+          "uniqueItems": true
+        }
+      }
+    },
+    "board": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["owner", "ships", "incomingShots"],
+      "properties": {
+        "owner": { "type": "string", "enum": ["Player", "Ai"] },
+        "ships": {
+          "type": "array",
+          "description": "Exactly one of each type, five in total (FR-002).",
+          "items": { "$ref": "#/$defs/ship" },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "incomingShots": {
+          "type": "array",
+          "description": "Occupancy only: the coordinates this board owner has been fired at, unique per cell (FR-006). Shot details are NOT duplicated here. Invariant: this set equals the targets, in the top-level shots array, of exactly those shots that were aimed at this board, so 'shots' remains the single authoritative history (AC-2 round-trip).",
+          "items": { "$ref": "#/$defs/coordinate" },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

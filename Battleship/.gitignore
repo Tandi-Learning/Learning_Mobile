@@ -1,0 +1,60 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+*.binlog
+
+# .NET / NuGet
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+packages/
+.vs/
+.idea/
+
+# Test and coverage output
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+TestResults/
+
+# MAUI / Android / iOS build artifacts
+*.apk
+*.aab
+*.ipa
+*.app/
+*.dSYM/
+Platforms/Android/Resources/Resource.designer.cs
+Platforms/Android/AndroidManifest.xml.bak
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and environment (constitution: security hygiene)
+*.env
+.env
+.dev.vars
+appsettings.*.local.json
+
+# Spec Kit and agent scratch
+.spec-context.json.bak
+*.tmp

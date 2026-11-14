@@ -1,0 +1,48 @@
+{
+  "workflow": "companion",
+  "specName": "001-battleship-game",
+  "branch": "001-battleship-game",
+  "selectedAt": "2026-11-10T19:47:49.172Z",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-11-12T19:34:54.202Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "user",
+      "at": "2026-11-12T22:49:30.991Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-11-13T02:11:49.677Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-11-13T02:18:00.808Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-11-13T06:08:56.166Z"
+    }
+  ],
+  "telemetryInstanceId": "574295f6-86d7-4576-937d-33c6350a642b",
+  "workingBranch": "master",
+  "assistant": "copilot"
+}
