@@ -35,7 +35,7 @@ tests live in `tests/Battleship.Tests/`.
 **Purpose**: Add the two new projects and stop the MAUI project from globbing their sources.
 
 - [x] T001 Create `Battleship.Core/Battleship.Core.csproj` targeting `net10.0` with `Nullable` and `ImplicitUsings` enabled, and add it to `Battleship.slnx`
-- [ ] T002 [P] Create `tests/Battleship.Tests/Battleship.Tests.csproj` targeting `net10.0` with `xunit`, `xunit.runner.visualstudio`, `Microsoft.NET.Test.Sdk` and a `ProjectReference` to `Battleship.Core/Battleship.Core.csproj`, and add it to `Battleship.slnx`
+- [x] T002 [P] Create `tests/Battleship.Tests/Battleship.Tests.csproj` targeting `net10.0` with `xunit`, `xunit.runner.visualstudio`, `Microsoft.NET.Test.Sdk` and a `ProjectReference` to `Battleship.Core/Battleship.Core.csproj`, and add it to `Battleship.slnx`
 - [ ] T003 Remove `Battleship.Core/**` and `tests/**` from the MAUI project's default `Compile`, `None` and `MauiXaml` items in `Battleship.csproj`, and add `<ProjectReference Include="Battleship.Core/Battleship.Core.csproj" />` (without the removals both folders compile into the app a second time)
 - [ ] T004 [P] Add board cell colours as light/dark `AppThemeBinding` pairs — concealed, own ship, miss, hit, sunk — to `Resources/Styles/Colors.xaml`
 

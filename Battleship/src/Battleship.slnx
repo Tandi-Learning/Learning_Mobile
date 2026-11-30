@@ -1,4 +1,7 @@
 <Solution>
   <Project Path="Battleship/Battleship.csproj" />
+  <Folder Name="/tests/">
+    <Project Path="tests/Battleship.Tests/Battleship.Tests.csproj" />
+  </Folder>
   <Project Path="Battleship.Core/Battleship.Core.csproj" />
 </Solution>
