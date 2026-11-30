@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Battleship/Battleship.csproj" />
+  <Project Path="Battleship.Core/Battleship.Core.csproj" />
+</Solution>
