@@ -35,6 +35,18 @@
     <Color x:Key="Gray900">#212121</Color>
     <Color x:Key="Gray950">#141414</Color>
 
+    <!-- Board cell states, concealed / own ship / miss / hit / sunk -->
+    <Color x:Key="BoardCellConcealedLight">#DCE4EF</Color>
+    <Color x:Key="BoardCellConcealedDark">#232B36</Color>
+    <Color x:Key="BoardCellOwnShipLight">#4C7FB8</Color>
+    <Color x:Key="BoardCellOwnShipDark">#7FA6D0</Color>
+    <Color x:Key="BoardCellMissLight">#8A8F96</Color>
+    <Color x:Key="BoardCellMissDark">#9AA1AA</Color>
+    <Color x:Key="BoardCellHitLight">#C62828</Color>
+    <Color x:Key="BoardCellHitDark">#EF5350</Color>
+    <Color x:Key="BoardCellSunkLight">#5D1010</Color>
+    <Color x:Key="BoardCellSunkDark">#FF8A80</Color>
+
     <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource Primary}"/>
     <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource Secondary}"/>
     <SolidColorBrush x:Key="TertiaryBrush" Color="{StaticResource Tertiary}"/>
