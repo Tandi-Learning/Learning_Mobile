@@ -4,22 +4,15 @@ namespace Battleship.Core.Game;
 /// One ship of a fleet: a kind, an orientation and an anchor cell. It is only placed
 /// once an anchor and orientation put every one of its cells on the board.
 /// </summary>
-public sealed class Ship
+public sealed class Ship(ShipKind kind)
 {
     private readonly HashSet<Coordinate> hits = [];
 
-    public Ship(ShipKind kind)
-    {
-        Kind = kind;
-        Length = kind.Length();
-        Cells = [];
-    }
-
     /// <summary>Kind of ship, which fixes its length.</summary>
-    public ShipKind Kind { get; }
+    public ShipKind Kind { get; } = kind;
 
     /// <summary>Number of cells the ship occupies, from <see cref="ShipKindExtensions.Length"/>.</summary>
-    public int Length { get; }
+    public int Length { get; } = kind.Length();
 
     /// <summary>Direction the ship runs from <see cref="Anchor"/>.</summary>
     public Orientation Orientation { get; private set; }
@@ -28,7 +21,7 @@ public sealed class Ship
     public Coordinate Anchor { get; private set; }
 
     /// <summary>Cells the ship occupies, empty until it is placed.</summary>
-    public IReadOnlyList<Coordinate> Cells { get; private set; }
+    public IReadOnlyList<Coordinate> Cells { get; private set; } = [];
 
     /// <summary>The hit cells, always a subset of <see cref="Cells"/>.</summary>
     public IReadOnlySet<Coordinate> Hits => hits;
@@ -87,12 +80,7 @@ public sealed class Ship
     /// <returns>True when the cell belongs to the ship and was not hit before.</returns>
     public bool RegisterHit(Coordinate target)
     {
-        if (!IsPlaced || !Cells.Contains(target))
-        {
-            return false;
-        }
-
-        return hits.Add(target);
+        return IsPlaced && Cells.Contains(target) && hits.Add(target);
     }
 
     private Coordinate[] BuildCells(Coordinate anchor, Orientation orientation)

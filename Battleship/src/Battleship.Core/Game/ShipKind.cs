@@ -24,13 +24,16 @@ public static class ShipKindExtensions
 {
     /// <summary>Number of cells the kind occupies on the board.</summary>
     /// <exception cref="ArgumentOutOfRangeException">The value is not a defined kind.</exception>
-    public static int Length(this ShipKind kind) => kind switch
+    public static int Length(this ShipKind kind)
     {
-        ShipKind.Carrier => 5,
-        ShipKind.Battleship => 4,
-        ShipKind.Cruiser => 3,
-        ShipKind.Submarine => 3,
-        ShipKind.Destroyer => 2,
-        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, "Unknown ship kind."),
-    };
+        return kind switch
+        {
+            ShipKind.Carrier => 5,
+            ShipKind.Battleship => 4,
+            ShipKind.Cruiser => 3,
+            ShipKind.Submarine => 3,
+            ShipKind.Destroyer => 2,
+            _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, "Unknown ship kind."),
+        };
+    }
 }

@@ -67,10 +67,15 @@ public readonly record struct Coordinate
 
     /// <summary>Reads a label such as "C7" and throws when it is not a valid cell.</summary>
     /// <exception cref="FormatException">The text is not a label from A1 to J10.</exception>
-    public static Coordinate Parse(string text) =>
-        TryParse(text, out Coordinate coordinate)
+    public static Coordinate Parse(string text)
+    {
+        return TryParse(text, out Coordinate coordinate)
             ? coordinate
             : throw new FormatException($"'{text}' is not a board cell label.");
+    }
 
-    public override string ToString() => Label;
+    public override string ToString()
+    {
+        return Label;
+    }
 }
