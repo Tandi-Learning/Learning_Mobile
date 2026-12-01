@@ -49,7 +49,7 @@ tests live in `tests/Battleship.Tests/`.
 
 ### Domain (`Battleship.Core`, no MAUI, no SQLite types)
 
-- [ ] T005 [P] Implement `Coordinate` in `Battleship.Core/Game/Coordinate.cs` — `Row` and `Column` in `0–9` (displayed `1–10` and `A–J`), `Label` returns the combined label (`"C7"` for column 2, row 6), parsing accepts exactly one letter `A–J` (case-insensitive) plus a number `1–10`, equality by value so coordinates work as shot keys
+- [x] T005 [P] Implement `Coordinate` in `Battleship.Core/Game/Coordinate.cs` — `Row` and `Column` in `0–9` (displayed `1–10` and `A–J`), `Label` returns the combined label (`"C7"` for column 2, row 6), parsing accepts exactly one letter `A–J` (case-insensitive) plus a number `1–10`, equality by value so coordinates work as shot keys
 - [ ] T006 [P] Implement `ShipKind` with lengths `Carrier 5, Battleship 4, Cruiser 3, Submarine 3, Destroyer 2` in `Battleship.Core/Game/ShipKind.cs` and `Orientation` (`Horizontal`, `Vertical`) in `Battleship.Core/Game/Orientation.cs`
 - [ ] T007 [P] Implement `Difficulty` (`Normal`, `Hard`) in `Battleship.Core/Game/Difficulty.cs`, `MatchPhase` (`Placement`, `PlayerTurn`, `ComputerTurn`, `Finished`) in `Battleship.Core/Game/MatchPhase.cs`, `ShotOutcome` (`Miss`, `Hit`, `Sunk`) in `Battleship.Core/Game/ShotOutcome.cs`, and `BoardSide` (`Player`, `Computer`) in `Battleship.Core/Game/BoardSide.cs`
 - [ ] T008 Implement `Ship` in `Battleship.Core/Game/Ship.cs` — `Kind`, `Orientation`, `Anchor` (top-left cell), `Cells` derived as `Length` consecutive cells from the anchor, `Hits` as a subset of `Cells`, `IsSunk` when `Hits.Count == Length`, `IsPlaced` when the anchor is assigned and validated
