@@ -1,10 +1,9 @@
-namespace Battleship.Pages.Controls
+namespace Battleship.Pages.Controls;
+
+public partial class TagView
 {
-    public partial class TagView
+    public TagView()
     {
-        public TagView()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
     }
 }

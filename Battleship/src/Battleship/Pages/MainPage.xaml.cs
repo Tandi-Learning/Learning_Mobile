@@ -1,14 +1,13 @@
 ﻿using Battleship.Models;
 using Battleship.PageModels;
 
-namespace Battleship.Pages
+namespace Battleship.Pages;
+
+public partial class MainPage : ContentPage
 {
-    public partial class MainPage : ContentPage
+    public MainPage(MainPageModel model)
     {
-        public MainPage(MainPageModel model)
-        {
-            InitializeComponent();
-            BindingContext = model;
-        }
+        InitializeComponent();
+        BindingContext = model;
     }
 }

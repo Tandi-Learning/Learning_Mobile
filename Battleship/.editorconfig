@@ -1,0 +1,12 @@
+# Settings for this project. The repository .editorconfig above still applies:
+# this file adds indentation only and does not set root = true.
+
+[*.cs]
+indent_style = space
+indent_size = 4
+tab_width = 4
+csharp_style_namespace_declarations = file_scoped:warning
+
+[*.{xaml,xml}]
+indent_style = space
+indent_size = 4

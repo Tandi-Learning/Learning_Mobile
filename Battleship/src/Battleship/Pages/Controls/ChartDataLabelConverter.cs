@@ -2,33 +2,32 @@ using Battleship.Models;
 using System;
 using System.Globalization;
 
-namespace Battleship.Pages.Controls
+namespace Battleship.Pages.Controls;
+
+public class ChartDataLabelConverter : IValueConverter
 {
-    public class ChartDataLabelConverter : IValueConverter
+    public object? Convert(object? value, Type targetType, object? parameter, CultureInfo culture)
     {
-        public object? Convert(object? value, Type targetType, object? parameter, CultureInfo culture)
+        if (value is CategoryChartData categoryData && parameter is string parameterValue)
         {
-            if (value is CategoryChartData categoryData && parameter is string parameterValue)
+            if (string.Equals(parameterValue, "title", StringComparison.OrdinalIgnoreCase))
             {
-                if (string.Equals(parameterValue, "title", StringComparison.OrdinalIgnoreCase))
-                {
-                    return categoryData.Title;
-                }
+                return categoryData.Title;
+            }
 
-                if (string.Equals(parameterValue, "count", StringComparison.OrdinalIgnoreCase))
-                {
-                    return categoryData.Count.ToString();
-                }
-
-                return value?.ToString();
+            if (string.Equals(parameterValue, "count", StringComparison.OrdinalIgnoreCase))
+            {
+                return categoryData.Count.ToString();
             }
 
             return value?.ToString();
         }
 
-        public object? ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)
-        {
-            throw new NotImplementedException();
-        }
+        return value?.ToString();
+    }
+
+    public object? ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)
+    {
+        throw new NotImplementedException();
     }
 }

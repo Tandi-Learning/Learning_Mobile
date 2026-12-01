@@ -1,10 +1,9 @@
-namespace Battleship.Pages.Controls
+namespace Battleship.Pages.Controls;
+
+public partial class AddButton
 {
-    public partial class AddButton
+    public AddButton()
     {
-        public AddButton()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
     }
 }

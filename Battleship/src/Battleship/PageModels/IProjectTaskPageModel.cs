@@ -1,11 +1,10 @@
 using Battleship.Models;
 using CommunityToolkit.Mvvm.Input;
 
-namespace Battleship.PageModels
+namespace Battleship.PageModels;
+
+public interface IProjectTaskPageModel
 {
-    public interface IProjectTaskPageModel
-    {
-        IAsyncRelayCommand<ProjectTask> NavigateToTaskCommand { get; }
-        bool IsBusy { get; }
-    }
+    IAsyncRelayCommand<ProjectTask> NavigateToTaskCommand { get; }
+    bool IsBusy { get; }
 }
