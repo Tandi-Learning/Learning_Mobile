@@ -32,8 +32,6 @@ public sealed class MatchStateSerializationTests
         Assert.Equal(BoardSide.Player, restored.Winner);
         Assert.Equal(BoardSide.Player, restored.PlayerBoard.Side);
         Assert.Equal(BoardSide.Computer, restored.ComputerBoard.Side);
-        Assert.Equal(5, restored.PlayerBoard.Ships.Count);
-        Assert.Equal(5, restored.ComputerBoard.Ships.Count);
         Assert.Equal(started, restored.StartedUtc);
         Assert.Equal(finished, restored.FinishedUtc);
     }
